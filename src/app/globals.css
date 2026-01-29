@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+:root {
+  /* Palette 2 Colors */
+  --color-background: #fffffe;   /* 白 */
+  --color-text: #00214d;         /* 濃い青 */
+  --color-primary: #00ebc7;      /* ターコイズ */
+  --color-secondary: #fde24f;    /* 黄色 */
+  --color-accent: #ff5470;       /* 明るい赤ピンク */
+  --color-neutral: #1b2d45;      /* グレー青 */
+}
+
+/* 全要素に丸文字フォント強制適用 (Next.js font variableを使用) */
+* {
+  font-family: var(--font-m-plus-rounded-1c), 'M PLUS Rounded 1c', 'Zen Maru Gothic', sans-serif !important;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text);
+}
